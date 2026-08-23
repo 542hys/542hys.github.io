@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2026-keyframe-selection
 excerpt: 'We propose a plug-and-play confidence-aware keyframe selection strategy to reduce redundant information and boost the efficiency of video understanding models.'
 date: 2026-01-01
-venue: 'ACM MM 2026 (Under Review)'
+venue: 'AAAI 27 (Under Review)'
 slidesurl: ''
 paperurl: ''
 bibtexurl: ''
