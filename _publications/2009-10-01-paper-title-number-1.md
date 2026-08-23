@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2025-acmmm-boundary-detection
 excerpt: 'This work focuses on long video chaptering, and proposes a novel framework combining frame captioning and boundary detection to achieve efficient long video understanding.'
 date: 2026-01-01
-venue: 'ACM MM 2026 (Under Review)'
+venue: 'AAAI 27 (Under Review)'
 slidesurl: ''
 paperurl: ''
 bibtexurl: ''
