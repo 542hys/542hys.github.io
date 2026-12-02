@@ -10,11 +10,11 @@ status: "Accepted"
 first_author: true
 home_order: 2
 figure:
-  path: /images/publications/boundary2chapter.webp
-  width: 960
-  height: 432
-  alt: "A video timeline with predicted chapter boundaries that divide the frames into three chapters."
-  caption: "Method schematic showing how detected boundaries structure the resulting chapters."
+  path: /images/publications/boundary2chapter.webp?v=framework
+  width: 1588
+  height: 798
+  alt: "Boundary2Chapter pipeline. The chapter planner calls BoundaryScout to select chapter boundaries and VisionProbe to caption frames where speech is insufficient. ChapterComposer combines the resulting evidence to generate timestamped chapters."
+  caption: "Boundary2Chapter framework with Chapter Planner, BoundaryScout, VisionProbe, and ChapterComposer."
 excerpt: "Boundary2Chapter models chapter boundaries from scene, speech, and visual cues and retrieves targeted visual descriptions when needed. On VidChapters-7M, it improves chaptering quality and reduces post-ASR inference time by 53.9%."
 ---
 
