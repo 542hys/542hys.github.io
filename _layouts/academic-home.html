@@ -1,0 +1,73 @@
+---
+layout: academic
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="intro">
+      <p class="eyebrow">Ph.D. student · Computer Science</p>
+      <h1>{{ site.author.name | escape }}</h1>
+      <p class="affiliation">{{ site.author.employer | escape }}</p>
+      <div class="intro-copy">
+        {{ content }}
+      </div>
+      <div class="links intro-links">
+        <a class="button" href="mailto:{{ site.author.email | escape }}">Email me</a>
+        <a class="button button-outline" href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <div class="portrait-frame">
+        <img src="{{ '/profile.jpg' | relative_url }}" width="878" height="1172" alt="Portrait of {{ site.author.name | escape }}" fetchpriority="high">
+      </div>
+      <figcaption>{{ site.author.location | escape }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="research-section" id="research" aria-labelledby="research-heading">
+  <div class="wrap">
+    <h2 id="research-heading">Research interests</h2>
+    <dl class="research-grid">
+      <div>
+        <dt>Long-form video understanding</dt>
+        <dd>Model temporal structure across long videos for chaptering and other multimodal tasks.</dd>
+      </div>
+      <div>
+        <dt>Video question answering</dt>
+        <dd>Find the moments that contain the evidence needed to answer a question.</dd>
+      </div>
+      <div>
+        <dt>Efficient video modeling</dt>
+        <dd>Use keyframe selection and token compression to reduce redundant computation.</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="section wrap" id="publications" aria-labelledby="publications-heading">
+  <div class="section-heading">
+    <h2 id="publications-heading">Research outputs</h2>
+    <p class="eyebrow">First author</p>
+  </div>
+  {% assign first_author_papers = site.publications | where: "first_author", true | sort: "home_order" %}
+  {% include academic-papers.html papers=first_author_papers %}
+</section>
+
+<section class="section education-section" id="education" aria-labelledby="education-heading">
+  <div class="wrap education-inner">
+    <div>
+      <h2 id="education-heading">Education</h2>
+      <p class="education-school">{{ site.author.employer | escape }}</p>
+    </div>
+    <dl class="education-list">
+      <div>
+        <dt>Ph.D. in Computer Science</dt>
+        <dd><time datetime="2025">2025</time>–present</dd>
+      </div>
+      <div>
+        <dt>B.Eng.</dt>
+        <dd><time datetime="2021">2021</time>–<time datetime="2025">2025</time></dd>
+      </div>
+    </dl>
+  </div>
+</section>

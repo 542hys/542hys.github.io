@@ -1,15 +1,17 @@
 ---
-title: "VSGA: Visual-Speech Guided Adaptive Sampling for LLM-Based Hour-Long Video Chaptering"
+layout: academic-paper
+title: "VSGA: Dual-Evidence Visual Acquisition for LLM-Based Long-Form Video Chaptering"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-tmm-vsga
-excerpt: 'We present VSGA, a visual-speech guided adaptive sampling method to facilitate hour-long video chaptering based on large language models.'
 date: 2026-01-01
-venue: 'IEEE Transactions on Multimedia (TMM) (Under Review)'
-slidesurl: ''
-paperurl: ''
-bibtexurl: ''
-citation: ' "VSGA: Visual-Speech Guided Adaptive Sampling for LLM-Based Hour-Long Video Chaptering". <i>IEEE Transactions on Multimedia (TMM)</i>. (Under Review)'
+venue: "IEEE Transactions on Multimedia (TMM)"
+status: "Under review, 2026"
+first_author: true
+home_order: 3
+excerpt: "VSGA selects visual evidence for chapter boundaries and chapter content separately. It combines a boundary-supervised LoRA selector with cross-modal complementarity modeling to improve boundary and title prediction under a sparse visual budget."
 ---
 
-This work targets hour-long video chaptering tasks. We propose Visual-Speech Guided Adaptive Sampling (VSGA), which leverages both visual and audio speech information to conduct adaptive frame sampling. The method well adapts to LLM-based long video understanding systems and effectively reduces the computation cost of ultra-long video modeling.
+## Summary
+
+VSGA separates the visual evidence needed to locate chapter boundaries from the evidence needed to describe chapter content. A boundary-supervised LoRA selector and cross-modal complementarity modeling work together to improve boundary and title prediction from a small set of frames.

@@ -1,36 +1,21 @@
 ---
-layout: archive
+layout: academic
 title: "Publications"
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<section class="wrap section archive" aria-labelledby="publications-heading">
+  <div class="section-heading">
+    <h1 id="publications-heading">Publications</h1>
+  </div>
+  {% assign first_author_papers = site.publications | where: "first_author", true | sort: "home_order" %}
+  {% assign other_papers = site.publications | where_exp: "paper", "paper.first_author != true" | sort: "date" | reverse %}
+  {% if first_author_papers.size > 0 %}
+    <h2 class="eyebrow archive-label">First-author research</h2>
+    {% include academic-papers.html papers=first_author_papers %}
+  {% endif %}
+  {% if other_papers.size > 0 %}
+    <h2 class="eyebrow archive-label">Other publications</h2>
+    {% include academic-papers.html papers=other_papers %}
+  {% endif %}
+</section>

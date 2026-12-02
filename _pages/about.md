@@ -1,14 +1,12 @@
 ---
+layout: academic-home
 permalink: /
-title: "YISONG HU homepage"
-author_profile: true
-redirect_from: 
+title: "Yisong Hu"
+description: "Yisong Hu is a Ph.D. student at Northwestern Polytechnical University researching long-form video understanding and multimodal learning."
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I'm a PhD student in Computer Science. My research focuses on **long-form video understanding and multimodal learning**.
-
-Recently, I mainly work on Video Question Answering (VideoQA), with particular interests in **token compression strategies and key frame selection algorithms** for efficient video qa.
-
-Email: 2021302831@mail.nwpu.edu.cn
+I study **long-form video understanding** and multimodal learning. My current work focuses on finding useful evidence in long videos for question answering and chaptering, with interests in keyframe selection and token compression.

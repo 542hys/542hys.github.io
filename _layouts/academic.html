@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign academic_title = site.author.name %}
+  {% unless page.url == "/" %}
+    {% assign academic_title = page.title | append: " | " | append: site.author.name %}
+  {% endunless %}
+  {% assign academic_description = page.description | default: page.excerpt | default: site.description %}
+  <title>{{ academic_title | escape }}</title>
+  <meta name="description" content="{{ academic_description | strip_html | strip_newlines | escape }}">
+  <meta name="theme-color" content="#f5f5ee">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-name" href="{{ '/' | relative_url }}" {% if page.url == "/" %}aria-current="page"{% endif %}>{{ site.author.name | escape }}</a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}#research">Research</a>
+        <a href="{{ '/' | relative_url }}#publications">Publications</a>
+        <a href="{{ '/' | relative_url }}#education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© {{ site.time | date: "%Y" }} {{ site.author.name | escape }}</p>
+      <div class="links">
+        <a href="mailto:{{ site.author.email | escape }}">Email</a>
+        <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

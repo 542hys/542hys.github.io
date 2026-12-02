@@ -1,15 +1,27 @@
 ---
-title: "Plug-and-Play Confidence-Aware Keyframe Selection for Efficient Video Understanding"
+layout: academic-paper
+title: "Reason First, Retrieve What Matters: Hypothesis-Guided Keyframe Selection for Long Video Understanding"
+short_name: "HypoKFS"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-keyframe-selection
-excerpt: 'We propose a plug-and-play confidence-aware keyframe selection strategy to reduce redundant information and boost the efficiency of video understanding models.'
-date: 2026-01-01
-venue: 'AAAI 27 (Under Review)'
-slidesurl: ''
-paperurl: ''
-bibtexurl: ''
-citation: ' "Plug-and-Play Confidence-Aware Keyframe Selection for Efficient Video Understanding". <i>ACM MM 2026</i>. (Under Review)'
+date: 2026-11-07
+venue: "arXiv"
+status: "Preprint"
+first_author: true
+home_order: 1
+authors:
+  - Yisong Hu
+  - Junbo Wang
+  - Yuke Li
+  - Jiangbin Zheng
+arxiv_url: https://arxiv.org/abs/2611.10609
+paperurl: https://arxiv.org/pdf/2611.10609
+excerpt: "HypoKFS couples keyframe selection with evolving answer hypotheses, retrieving evidence that helps distinguish competing answers. The training-free framework improves Qwen3-VL accuracy on Video-MME from 69.1% to 72.9%."
 ---
 
-Despite the strong performance of Multi-modal Large Language Models (MLLMs) in Video Question Answering (VideoQA), accurately grounding visual evidence in long videos remains challenging. Existing methods typically perform keyframe selection uniformly across all samples based on frame–text relevance, overlooking the fact that a large portion of questions can already be correctly answered with uniformly sampled frames. In this paper, we propose Confidence-Aware Keyframe Selection(CA-KFS), a confidence-aware keyframe selection framework. For predictions obtained from uniform sampling, we directly accept high-confidence answers. For low-confidence cases, we formulate keyframe selection as an optimization problem with three key objectives: (1) distribution-weighted frame–option relevance based on the initial answer probabilities, (2) coverage over candidate options to avoid missing relevant evidence, and (3) discriminability of selected frames to reduce uncertainty. Experiments on VideoMME and LongVideoBench show that our training-free CA-KFS reduces cross-modal query retrieval of visual and text tokens by 77.3\% and 74.3\%, while improving accuracy over uniform sampling by 1.9\% and 4.9\%, respectively.
+## Abstract
+
+HypoKFS starts with a sparse sample of frames and uses the model’s initial answer hypotheses to decide whether additional frames are needed. When the evidence is insufficient, the hypotheses guide retrieval toward frames that distinguish between competing answers. The model then updates its answer using the new evidence and can repeat the process.
+
+The training-free framework improves Qwen3-VL accuracy on Video-MME from 69.1% to 72.9%. The study also evaluates HypoKFS on LongVideoBench and MLVU.
