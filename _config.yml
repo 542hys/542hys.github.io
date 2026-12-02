@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Yisong Hu / Personal Website"
 title_separator          : "-"
 name                     : &name "Yisong Hu"
-description              : &description "Ph.D. Student in Computer Science, focusing on multimodal long video understanding, video qa/captioning/chaptering."
+description              : &description "Yisong Hu is a Ph.D. student in Software Engineering at Northwestern Polytechnical University, studying streaming video understanding and test-time training for asynchronous queries."
 url                      : https://542hys.github.io
 baseurl                  : ""
 repository               : "542hys/542hys.github.io"
@@ -22,7 +22,7 @@ author:
   avatar           : "https://542hys.github.io/profile.jpg"
   name             : "Yisong Hu"
   pronouns         :
-  bio              : "Ph.D. Student in Computer Science\nNorthwestern Polytechnical University\nEducation: B.Eng. (2021-2025), Ph.D. (2025-Present)\nResearch: Multimodal Long Video Understanding, VideoQA, Keyframe Selection, Token Compression"
+  bio              : "Ph.D. Student in Software Engineering\nNorthwestern Polytechnical University\nResearch: Streaming video understanding and test-time training for asynchronous queries"
   location         : "Xi'an, China"
   employer         : "Northwestern Polytechnical University"
   uri              :

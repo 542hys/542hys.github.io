@@ -17,6 +17,14 @@ authors:
   - Jiangbin Zheng
 arxiv_url: https://arxiv.org/abs/2611.10609
 paperurl: https://arxiv.org/pdf/2611.10609
+figure:
+  path: /images/publications/hypokfs.webp
+  width: 1600
+  height: 694
+  alt: "HypoKFS uses a first pass over sparse frames to build answer hypotheses, then retrieves frames that best distinguish the remaining options."
+  caption: "HypoKFS overview by Hu et al., Figure 2 of the arXiv preprint."
+  source: https://arxiv.org/html/2611.10609v1#S3.F2
+  license: https://creativecommons.org/licenses/by/4.0/
 excerpt: "HypoKFS couples keyframe selection with evolving answer hypotheses, retrieving evidence that helps distinguish competing answers. The training-free framework improves Qwen3-VL accuracy on Video-MME from 69.1% to 72.9%."
 ---
 

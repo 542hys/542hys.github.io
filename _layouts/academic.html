@@ -8,6 +8,9 @@
     {% assign academic_title = page.title | append: " | " | append: site.author.name %}
   {% endunless %}
   {% assign academic_description = page.description | default: page.excerpt | default: site.description %}
+  {% if page.url == "/" %}
+    {% assign academic_description = site.description %}
+  {% endif %}
   <title>{{ academic_title | escape }}</title>
   <meta name="description" content="{{ academic_description | strip_html | strip_newlines | escape }}">
   <meta name="theme-color" content="#f5f5ee">

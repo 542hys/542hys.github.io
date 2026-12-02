@@ -14,6 +14,22 @@ layout: academic
       <a class="button button-outline" href="{{ page.paperurl | escape }}">PDF</a>
     </div>
   {% endif %}
+  {% if page.figure %}
+    <figure class="detail-figure">
+      <a href="{{ page.figure.path | relative_url }}" aria-label="Open full-size figure">
+        <img src="{{ page.figure.path | relative_url }}" width="{{ page.figure.width }}" height="{{ page.figure.height }}" alt="{{ page.figure.alt | escape }}" decoding="async">
+      </a>
+      <figcaption>
+        {{ page.figure.caption | escape }}
+        {% if page.figure.source %}
+          <a href="{{ page.figure.source | escape }}">Original figure</a>
+        {% endif %}
+        {% if page.figure.license %}
+          · <a href="{{ page.figure.license | escape }}">CC BY 4.0</a>. Resized and converted to WebP.
+        {% endif %}
+      </figcaption>
+    </figure>
+  {% endif %}
   <div class="detail-body">
     {{ content }}
   </div>

@@ -1,13 +1,18 @@
 <ul class="paper-list">
   {% for paper in include.papers %}
-    <li class="paper">
-      <div class="paper-meta">
-        <p class="paper-venue">{{ paper.venue | escape }}</p>
-        {% if paper.status %}
-          <p class="paper-status{% if paper.status == 'Accepted' %} is-accepted{% endif %}">{{ paper.status | escape }}</p>
-        {% endif %}
-      </div>
-      <div>
+    <li class="paper{% if paper.figure %} paper-with-figure{% endif %}">
+      {% if paper.figure %}
+        <div class="paper-thumb">
+          <img src="{{ paper.figure.path | relative_url }}" width="{{ paper.figure.width }}" height="{{ paper.figure.height }}" alt="{{ paper.figure.alt | escape }}" loading="lazy" decoding="async">
+        </div>
+      {% endif %}
+      <div class="paper-copy">
+        <div class="paper-meta">
+          <p class="paper-venue">{{ paper.venue | escape }}</p>
+          {% if paper.status %}
+            <p class="paper-status{% if paper.status == 'Accepted' %} is-accepted{% endif %}">{{ paper.status | escape }}</p>
+          {% endif %}
+        </div>
         <h3><a href="{{ paper.url | relative_url }}">{% if paper.short_name %}<span class="paper-name">{{ paper.short_name | escape }}</span> {% endif %}{{ paper.title | escape }}</a></h3>
         {% if paper.authors %}
           <p class="paper-authors">{% for author in paper.authors %}{% if author == site.author.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
