@@ -10,11 +10,11 @@ status: "Under review, 2026"
 first_author: true
 home_order: 3
 figure:
-  path: /images/publications/vsga.webp
-  width: 960
-  height: 432
-  alt: "Video frames branch into boundary evidence and content evidence, which jointly support chapter boundary and title prediction."
-  caption: "Method schematic showing the two visual evidence streams used in chapter prediction."
+  path: /images/publications/vsga.webp?v=framework
+  width: 994
+  height: 410
+  alt: "VSGA acquires boundary evidence and complementary visual frames, fuses them into captions, and combines the captions with the transcript to prompt a language model to generate timestamped chapters."
+  caption: "VSGA framework showing boundary evidence acquisition, complementary visual acquisition, and evidence fusion."
 excerpt: "VSGA selects visual evidence for chapter boundaries and chapter content separately. It combines a boundary-supervised LoRA selector with cross-modal complementarity modeling to improve boundary and title prediction under a sparse visual budget."
 ---
 
